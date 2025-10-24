@@ -150,3 +150,35 @@ nav a:hover {
     width: 200px;
     text-align: center;
 }
+/* ---------- PUNTO 8: Landing Page con Grid y Flex ---------- */
+.landing {
+    display: grid;
+    place-items: center;
+    min-height: 80vh;
+    background-image: url('https://upload.wikimedia.org/wikipedia/en/2/2d/Dota_2_logo.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.contenido-hero {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border: 2px solid #0b1320;
+    border-radius: 10px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.boton {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #0b1320;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.boton:hover {
+    background-color: #1a2440;
+}
