@@ -1,0 +1,152 @@
+/* ---------- PUNTO 4: Modelo de Cajas + Flex ---------- */
+.contenedor-cajas {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+    background-color: #f4f6f8;
+}
+
+.tarjeta {
+    width: 250px;
+    background-color: #dfe6f3;
+    border: 2px solid #0b1320;
+    margin: 15px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.tarjeta h3 {
+    color: #0b1320;
+}
+/* ---------- PUNTO 5: Grid + Flex (Blog) ---------- */
+body {
+    margin: 0;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.articulos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+article {
+    background-color: #dfe6f3;
+    border: 2px solid #0b1320;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+aside {
+    background-color: #f4f6f8;
+    border: 1px solid #0b1320;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #0b1320;
+}
+
+nav li {
+    margin: 0 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+}
+
+nav a:hover {
+    background-color: #1a2440;
+}
+/* ---------- PUNTO 6: Galería con Grid ---------- */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 20px;
+    background-color: #f4f6f8;
+}
+
+.galeria div {
+    border: 2px solid #0b1320;
+    padding: 10px;
+    background-color: #dfe6f3;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.galeria img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+/* ---------- PUNTO 7: Dashboard con Sidebar ---------- */
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    min-height: 80vh;
+}
+
+.sidebar {
+    background-color: #0b1320;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 10px 0;
+}
+
+.sidebar a {
+    color: #dfe6f3;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    text-decoration: underline;
+}
+
+.contenido {
+    background-color: #f4f6f8;
+    padding: 20px;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.tarjeta-dash {
+    background-color: #dfe6f3;
+    border: 2px solid #0b1320;
+    border-radius: 6px;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+}
