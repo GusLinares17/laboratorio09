@@ -182,3 +182,39 @@ nav a:hover {
 .boton:hover {
     background-color: #1a2440;
 }
+/* ---------- PUNTO 3: Index (menú simple) ---------- */
+/* ---- Centrar index ---- */
+main.menu {
+  /* ocupa la altura restante entre header y footer */
+  min-height: calc(100vh - 160px); /* ajusta si tu header/footer tienen otro alto */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* centra vertical */
+  align-items: center;       /* centra horizontal */
+  text-align: center;
+}
+
+.menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;                 /* separación entre botones */
+  width: 100%;
+  max-width: 360px;          /* columna de botones centrada */
+}
+
+.menu li { margin: 0; }
+
+.menu a {
+  display: block;
+  text-decoration: none;
+  background: #dfe6f3;
+  color: #0b1320;
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: 1px solid #0b1320;
+  text-align: center;
+}
+
